@@ -1,7 +1,0 @@
-*.pcap
-*.pcapng
-*.exe
-*.dll
-*.zip
-.DS_Store
-Thumbs.db
