@@ -1,0 +1,9 @@
+Index of all 16 Wireshark screenshots, grouped by investigation stage:
+
+1. Port scan: TCP SYN scan of ports 1-1024, ports 80 and 22 answer SYN-ACK
+2. Web reconnaissance: HTTP discovery, directory enumeration, sqlmap 1.4.7
+3. Web shell upload: dbfunctions.php uploaded through upload.php
+4. Command execution: commands run through the cmd parameter as www-data
+5. Reverse shell: Python payload to 10.251.96.4:4422, handshake and session traffic
+
+Each figure has a caption with the packet or stream number. Times are approximate UTC (2021-02-07, +/-1 s).
