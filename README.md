@@ -9,7 +9,7 @@ Network forensics investigation of a packet capture from the Blue Team Labs Onli
 | **Analyst** | Khan Awais |
 | **Analysis type** | Network traffic analysis (PCAP) |
 | **Tools** | Wireshark; Gobuster 3.0.1 and sqlmap 1.4.7 identified as the attacker's tools |
-| **Full report** | [`reports/NETWORK_ANALYSIS_-_WEBSHELL_FULL_REPORT.docx`](reports/NETWORK_ANALYSIS_-_WEBSHELL_FULL_REPORT.docx) |
+| **Full report** | [`reports/NETWORK_ANALYSIS_-_WEBSHELL_FULL_REPORT.docx`](report/NETWORK_ANALYSIS_-_WEBSHELL_FULL_REPORT.docx) |
 | **IOCs** | [`iocs/iocs.csv`](iocs/iocs.csv) |
 
 ## Key findings
