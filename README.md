@@ -161,7 +161,7 @@ index=web dest_ip="10.251.96.5" uri_path="*/dbfunctions.php*"
 ```
 ├── README.md
 ├── LICENSE
-├── reports/    full incident report.docx
+├── reports/    full incident report (.docx)
 ├── iocs/       iocs.csv
 └── evidence/
     └── screenshots/   16 Wireshark screenshots, numbered in report order
