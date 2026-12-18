@@ -1,4 +1,4 @@
-# Web Shell Attack: PCAP Incident Analysis (BTLO)
+# Web Shell Attack: PCAP Incident Analysis (BTLO) 
 
 Network forensics investigation of a packet capture from the Blue Team Labs Online (BTLO) challenge **Network Analysis – Web Shell**. The capture shows an internal host scanning another internal host, abusing a file upload to plant a PHP web shell, running commands through it, and opening a reverse shell.
 
