@@ -48,7 +48,7 @@ All 16 Wireshark screenshots from the analysis, grouped by investigation stage. 
 
 | Stage | Folder | Figures | What it shows |
 |---|---|---|---|
-| 1. Port scan | [`01-port-scan/`](01-port-scan) | 1-2 | TCP SYN scan of ports 1-1024; ports 80 and 22 answer SYN-ACK |
+| 1. Port scan | [`Evidence/01-port-scan/`](01-port-scan) | 1-2 | TCP SYN scan of ports 1-1024; ports 80 and 22 answer SYN-ACK |
 | 2. Web reconnaissance | [`02-web-reconnaissance/`](02-web-reconnaissance) | 3-5 | HTTP discovery, directory enumeration (Gobuster pattern), sqlmap 1.4.7 |
 | 3. Web shell upload | [`03-web-shell-upload/`](03-web-shell-upload) | 6-10 | PHP web shell `dbfunctions.php` uploaded through `upload.php` |
 | 4. Command execution | [`04-command-execution/`](04-command-execution) | 11-13 | Commands run through the `cmd` parameter as `www-data` |
